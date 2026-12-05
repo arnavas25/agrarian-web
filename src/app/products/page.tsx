@@ -2,18 +2,17 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import Footer from "@/components/Footer";
 import CTASection from "@/components/CTASection";
+import ProductCard from "@/components/ProductCard";
 
 type Product = {
   id: string;
   name: string;
   slug: string;
   type: "Biological" | "Chemical";
-  category: string;
+  category: "Soil Health" | "Plant Health" | "Plant Fertility" | "Plant Protection";
   subtitle: string;
-  desc: string;
   image: string;
 };
 
@@ -23,9 +22,8 @@ const productsList: Product[] = [
     name: "Beauver",
     slug: "beauver",
     type: "Biological",
-    category: "Bio Insecticide",
+    category: "Plant Protection",
     subtitle: "Bio Insecticide",
-    desc: "Beneficial entomopathogenic fungi controlling sucking pests and caterpillars safely.",
     image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
@@ -33,9 +31,8 @@ const productsList: Product[] = [
     name: "Bravo",
     slug: "bravo",
     type: "Chemical",
-    category: "Pest Management",
+    category: "Plant Protection",
     subtitle: "Control BPH & Whiteflies",
-    desc: "Rapid knockdown formulation engineered for pest resistance breaking in paddy and cotton.",
     image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
@@ -45,7 +42,6 @@ const productsList: Product[] = [
     type: "Biological",
     category: "Soil Health",
     subtitle: "Biological Soil Amendment",
-    desc: "Multi-strain bacterial inoculant improving nutrient uptake and organic matter decomposition.",
     image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
@@ -53,9 +49,8 @@ const productsList: Product[] = [
     name: "Beauver Granules",
     slug: "beauver",
     type: "Biological",
-    category: "Bio Insecticide",
+    category: "Plant Protection",
     subtitle: "Soil Grubs & Termite Control",
-    desc: "Soil applied biological granules guarding the root zone against subterranean grubs.",
     image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
@@ -63,9 +58,8 @@ const productsList: Product[] = [
     name: "Bravo Super",
     slug: "bravo",
     type: "Chemical",
-    category: "Pest Management",
+    category: "Plant Protection",
     subtitle: "Broad Spectrum Protectant",
-    desc: "High-grade suspension concentrate for targeted foliage pest elimination.",
     image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
@@ -73,9 +67,8 @@ const productsList: Product[] = [
     name: "Crobia BioNPK",
     slug: "crobia",
     type: "Biological",
-    category: "Bio-Fertilizer",
+    category: "Plant Fertility",
     subtitle: "Complete Microbial Nutrition",
-    desc: "Consortium of nitrogen-fixing, phosphorus-solubilizing, and potash-mobilizing bacteria.",
     image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
@@ -83,9 +76,8 @@ const productsList: Product[] = [
     name: "Beauver Ultra",
     slug: "beauver",
     type: "Biological",
-    category: "Bio Insecticide",
+    category: "Plant Health",
     subtitle: "High Spore Density",
-    desc: "Concentrated liquid formulation designed for mechanized aerial or tractor spraying.",
     image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
@@ -93,9 +85,8 @@ const productsList: Product[] = [
     name: "Bravo Shield",
     slug: "bravo",
     type: "Chemical",
-    category: "Pest Management",
+    category: "Plant Health",
     subtitle: "Translaminar Defense",
-    desc: "Protects leaf undersides and dense canopy interiors where pests shelter.",
     image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
@@ -105,7 +96,6 @@ const productsList: Product[] = [
     type: "Biological",
     category: "Soil Health",
     subtitle: "Endomycorrhizal Fungi",
-    desc: "Expands root absorption surface area by up to 700% for extreme drought resilience.",
     image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
@@ -115,148 +105,105 @@ const productsList: Product[] = [
     type: "Biological",
     category: "Plant Fertility",
     subtitle: "Seed Treatment Inoculant",
-    desc: "Coating microbes that jumpstart germination and provide early seedling vigor.",
     image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
 ];
 
+const categories = [
+  "All",
+  "Soil Health",
+  "Plant Health",
+  "Plant Fertility",
+  "Plant Protection",
+] as const;
+
 export default function ProductsCatalogPage() {
+  const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [filterType, setFilterType] = useState<"All" | "Biological" | "Chemical">("All");
 
-  const filtered = productsList.filter(
-    (p) => filterType === "All" || p.type === filterType
-  );
+  const filtered = productsList.filter((p) => {
+    const matchesCat =
+      selectedCategory === "All" || p.category === selectedCategory;
+    const matchesType = filterType === "All" || p.type === filterType;
+    return matchesCat && matchesType;
+  });
 
   return (
     <main className="w-full bg-[#F7F5F0] overflow-x-hidden">
-      {/* 1. CATALOG HEADER */}
-      <section className="w-full bg-[#0F2318] text-white pt-12 sm:pt-16 pb-14 sm:pb-20 px-5 sm:px-12 lg:px-[120px]">
-        <div className="mx-auto max-w-[1440px]">
-          <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6">
-            <div>
-              <span className="font-bebas text-xs sm:text-base tracking-widest text-[#F5B800] uppercase block mb-2 sm:mb-3">
-                Full Product Range
-              </span>
-              <h1 className="font-bebas text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white tracking-tight leading-none">
-                Explore All
-              </h1>
-              <p className="mt-3 sm:mt-4 text-sm sm:text-lg text-[#E8E0D0] max-w-xl">
-                Certified biological inputs and scientific agrochemicals engineered
-                to protect yields and restore soil biodiversity.
-              </p>
-            </div>
-
-            <div className="flex items-center gap-3 sm:gap-4 bg-[#163A24] border border-[#2D6A3F]/50 px-5 sm:px-6 py-2.5 sm:py-3 rounded-2xl">
-              <span className="font-bebas text-3xl sm:text-4xl text-[#F5B800]">
-                {filtered.length}
-              </span>
-              <span className="text-[11px] sm:text-xs uppercase tracking-wider font-semibold text-[#E8E0D0]">
-                Products <br />
-                Available
-              </span>
-            </div>
+      {/* 1. FILTER CONTROLS BAR (Clean Top Start matching Figma Node 2856:2383) */}
+      <section className="w-full pt-8 sm:pt-12 pb-6 sm:pb-8 px-5 sm:px-10 lg:px-[120px] bg-[#F7F5F0]">
+        <div className="mx-auto max-w-[1440px] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+          {/* Category Pills */}
+          <div className="flex items-center gap-2.5 overflow-x-auto pb-1 lg:pb-0 w-full lg:w-auto scrollbar-none">
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setSelectedCategory(cat)}
+                className={`whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium border transition-colors touch-manipulation font-sans ${
+                  selectedCategory === cat
+                    ? "bg-[#FFC000] border-[#FFC000] text-[#0F2318] font-semibold shadow-sm"
+                    : "bg-white border-[#9EA6B1]/60 text-[#0F2318] hover:border-[#204d39]"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
           </div>
-        </div>
-      </section>
 
-      {/* 2. FILTER CONTROLS BAR */}
-      <section className="sticky top-[64px] sm:top-[80px] z-30 w-full bg-white/95 border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-12 lg:px-[120px]">
-        <div className="mx-auto max-w-[1440px] flex items-center justify-between">
-          <div className="flex items-center gap-2 sm:gap-3 overflow-x-auto scrollbar-none">
-            <span className="text-xs font-semibold uppercase text-[#737F8F] shrink-0">
-              Filter:
-            </span>
+          {/* Right Dark Pill Toggle */}
+          <div className="inline-flex items-center bg-[#0F2318] p-1 rounded-full shrink-0">
             {(["All", "Biological", "Chemical"] as const).map((type) => (
               <button
                 key={type}
+                type="button"
                 onClick={() => setFilterType(type)}
-                className={`px-4 sm:px-5 py-1.5 sm:py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all whitespace-nowrap ${
+                className={`px-4 sm:px-5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors touch-manipulation font-sans ${
                   filterType === type
-                    ? "bg-[#204d39] text-white shadow-sm"
-                    : "bg-[#F7F5F0] text-[#4A525C] hover:bg-[#EFF1F3]"
+                    ? "bg-white text-[#0F2318] font-semibold"
+                    : "text-white hover:text-[#FFC000]"
                 }`}
               >
                 {type}
               </button>
             ))}
           </div>
-
-          <span className="text-xs text-[#737F8F] hidden sm:block">
-            Showing all certified formulas
-          </span>
         </div>
       </section>
 
-      {/* 3. PRODUCT CARDS GRID */}
-      <section className="w-full py-12 sm:py-20 px-4 sm:px-12 lg:px-[120px]">
+      {/* 2. PRODUCT CATALOG GRID */}
+      <section className="w-full pb-16 sm:pb-24 px-5 sm:px-10 lg:px-[120px]">
         <div className="mx-auto max-w-[1440px]">
+          <p className="text-sm italic text-[#4A525C] mb-6 font-sans">
+            {filtered.length} Products
+          </p>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filtered.map((item) => (
-              <div
+              <ProductCard
                 key={item.id}
-                className="bg-white rounded-2xl p-5 sm:p-8 border border-[#DCDFE3] flex flex-col justify-between hover:shadow-xl hover:border-[#204d39]/40 transition-all duration-300 group"
-              >
-                <div>
-                  {/* Badges */}
-                  <div className="flex items-center justify-between mb-4">
-                    <span
-                      className={`text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider ${
-                        item.type === "Biological"
-                          ? "bg-[#EBF5EE] text-[#204d39]"
-                          : "bg-[#FFF4E5] text-[#B76E00]"
-                      }`}
-                    >
-                      {item.type}
-                    </span>
-                    <span className="text-xs text-[#737F8F] font-medium">
-                      {item.category}
-                    </span>
-                  </div>
-
-                  {/* Image */}
-                  <div className="relative w-full h-56 flex items-center justify-center my-4 overflow-hidden">
-                    <Image
-                      src={item.image}
-                      alt={item.name}
-                      fill
-                      className="object-contain group-hover:scale-105 transition-transform duration-300"
-                    />
-                  </div>
-
-                  {/* Info */}
-                  <h3 className="font-bebas text-3xl text-[#0F2318] mt-4">
-                    {item.name}
-                  </h3>
-                  <p className="text-sm font-medium text-[#737F8F]">
-                    {item.subtitle}
-                  </p>
-                  <p className="text-xs text-[#4A525C] mt-2 leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-
-                {/* Explore button */}
-                <div className="mt-6 pt-4 border-t border-gray-100">
-                  <Link
-                    href={`/products/${item.slug}`}
-                    className="w-full inline-flex items-center justify-center bg-[#204d39] hover:bg-[#163a24] text-white text-sm font-medium py-3 rounded-full transition-colors group-hover:bg-[#0F2318]"
-                  >
-                    <span>Explore Product</span>
-                    <span className="ml-2 group-hover:translate-x-1 transition-transform">
-                      →
-                    </span>
-                  </Link>
-                </div>
-              </div>
+                name={item.name}
+                slug={item.slug}
+                type={item.type}
+                subtitle={item.subtitle}
+                image={item.image}
+              />
             ))}
+          </div>
+
+          <div className="mt-12 text-center">
+            <Link
+              href="/solutions"
+              className="inline-flex items-center justify-center gap-2 bg-[#0F2318] hover:bg-[#163A24] text-white text-sm sm:text-base font-medium px-10 py-3.5 rounded-full transition-colors shadow-md font-sans"
+            >
+              <span>Explore All</span>
+              <span>↗</span>
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* 4. CTA */}
       <CTASection />
-
-      {/* 5. FOOTER */}
       <Footer />
     </main>
   );
