@@ -83,8 +83,8 @@ export default function Home() {
             sizes="100vw"
             className="object-cover object-[55%_20%] sm:object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/65 to-black/15 sm:from-black/80 sm:via-black/40 sm:to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#071400]/85 via-transparent to-black/20 sm:from-[#071400]/65 sm:via-transparent sm:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-transparent sm:from-black/35 sm:via-transparent sm:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#071400]/60" />
         </div>
 
         {/* Hero Content */}
@@ -319,9 +319,9 @@ export default function Home() {
             alt="Agriculture Finance"
             fill
             sizes="100vw"
-            className="object-cover object-center opacity-25"
+            className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A1910] via-[#0A1910]/90 to-[#0A1910]/65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A1910]/95 via-[#0A1910]/70 to-[#0A1910]/20" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-[1440px] px-5 sm:px-10 lg:px-12 xl:px-[120px]">

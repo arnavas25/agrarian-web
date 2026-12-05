@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 
 type ProductDetails = {
@@ -272,42 +273,7 @@ export default async function ProductDetailPage({
       </section>
 
       {/* 4. READY TO GO WITH NATURE? CTA BANNER */}
-      <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
-        <div className="absolute inset-0 pointer-events-none">
-          <Image
-            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
-            alt="Field Background"
-            fill
-            className="object-cover opacity-40"
-          />
-          <div className="absolute inset-0 bg-black/60" />
-        </div>
-
-        <div className="relative z-10 mx-auto max-w-[1200px] px-5 sm:px-6 text-center flex flex-col items-center">
-          <h2 className="font-bebas text-4xl sm:text-6xl md:text-[64px] text-white tracking-wide leading-tight">
-            <span>{`Ready to `}</span>
-            <span className="text-[#f5b800]">Go With Nature?</span>
-          </h2>
-          <p className="mt-3 sm:mt-4 text-sm sm:text-[16px] text-white/80 max-w-[520px] font-sans leading-relaxed">
-            Join thousands of farmers across India who have already made the switch to zero residue, sustainable farming solutions.
-          </p>
-          <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5 w-full sm:w-auto">
-            <Link
-              href="/partner"
-              className="w-full sm:w-auto bg-[#f5b800] hover:bg-[#e0a800] text-[#0f2318] font-medium text-[14px] px-[36px] py-[16px] rounded-[40px] flex items-center justify-center gap-[15px] transition-all shadow-md active:scale-95 font-sans"
-            >
-              <span>{`Contact Us Today `}</span>
-              <span>→</span>
-            </Link>
-            <Link
-              href="/products"
-              className="w-full sm:w-auto border border-white/35 hover:border-white text-white/70 hover:text-white font-medium text-[14px] px-[37px] py-[15px] rounded-[40px] transition-all font-sans text-center"
-            >
-              Explore Products
-            </Link>
-          </div>
-        </div>
-      </section>
+      <CTASection />
 
       {/* 5. FOOTER */}
       <Footer />

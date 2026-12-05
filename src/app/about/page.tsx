@@ -50,7 +50,8 @@ export default function AboutPage() {
             sizes="100vw"
             className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" />
+          <div className="absolute inset-0 bg-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/45" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-[1440px] w-full px-5 sm:px-10 lg:px-[120px] pb-10 sm:pb-14">
@@ -103,7 +104,7 @@ export default function AboutPage() {
               sizes="(max-width: 1024px) 100vw, 75vw"
               className="object-cover object-center"
             />
-            <div className="absolute inset-0 bg-black/25" />
+            <div className="absolute inset-0 bg-black/20" />
           </div>
         </div>
 
