@@ -26,7 +26,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Protection",
     subtitle: "Bio Insecticide",
     desc: "Targeted fungal bio-agent that controls whiteflies, thrips, and aphids without harmful residue.",
-    image: "/assets/a90b9dd9-c348-4095-8ded-ce88e220e040.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "2",
@@ -36,7 +36,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Protection",
     subtitle: "Control BPH & Whiteflies",
     desc: "Precision crop protection with rapid knockdown against brown planthopper and sucking pests.",
-    image: "/assets/e96ca234-699c-430d-9293-3ba37713c5db.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "3",
@@ -46,7 +46,7 @@ const allProducts: ProductItem[] = [
     category: "Soil Health",
     subtitle: "Biological Soil Amendment",
     desc: "Beneficial microbial cultures that revive soil biodiversity and unlock bound phosphorus.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
     id: "4",
@@ -56,7 +56,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Health",
     subtitle: "Bio Insecticide Concentrated",
     desc: "Enhanced spore count formulation for rapid canopy pest mitigation and systemic plant immunity.",
-    image: "/assets/a90b9dd9-c348-4095-8ded-ce88e220e040.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "5",
@@ -66,7 +66,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Protection",
     subtitle: "Broad Spectrum Protectant",
     desc: "Targeted foliar protection formulated to safeguard paddy, cotton, and horticulture crops.",
-    image: "/assets/e96ca234-699c-430d-9293-3ba37713c5db.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "6",
@@ -76,7 +76,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Fertility",
     subtitle: "Slow-Release Soil Enrichment",
     desc: "Granular bio-fertilizer carrier delivering active rhizobacteria straight to root zones.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
     id: "7",
@@ -86,7 +86,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Protection",
     subtitle: "Targeted Pest Defense",
     desc: "Formulated for organic and export-grade crops demanding absolute zero pesticide residue.",
-    image: "/assets/a90b9dd9-c348-4095-8ded-ce88e220e040.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "8",
@@ -96,7 +96,7 @@ const allProducts: ProductItem[] = [
     category: "Plant Health",
     subtitle: "Targeted Crop Shield",
     desc: "Systemic translaminar action protecting delicate new vegetative flushes from severe infestation.",
-    image: "/assets/e96ca234-699c-430d-9293-3ba37713c5db.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "9",
@@ -106,7 +106,7 @@ const allProducts: ProductItem[] = [
     category: "Soil Health",
     subtitle: "Drip Irrigation Inoculant",
     desc: "Liquid inoculant designed for fertigation systems, enhancing root mycorrhizal symbiosis.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
 ];
 
@@ -150,7 +150,7 @@ export default function SolutionsPage() {
       </section>
 
       {/* 2. FILTER & CATALOG CONTROLS */}
-      <section className="sticky top-[80px] z-30 w-full bg-white/95 backdrop-blur-md border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-12 lg:px-[120px] shadow-sm">
+      <section className="sticky top-[64px] sm:top-[80px] z-30 w-full bg-white/95 border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-12 lg:px-[120px] shadow-sm">
         <div className="mx-auto max-w-[1440px] flex flex-col md:flex-row items-start md:items-center justify-between gap-3 sm:gap-4">
           {/* Category Tabs */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 w-full md:w-auto scrollbar-none">

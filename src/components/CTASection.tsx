@@ -7,10 +7,11 @@ export default function CTASection() {
       {/* Background image & gradient overlay */}
       <div className="absolute inset-0 pointer-events-none">
         <Image
-          src="/assets/6d05a77f-29d7-4f4e-9827-e51751642b62.png"
+          src="/assets/6d05a77f-29d7-4f4e-9827-e51751642b62.webp"
           alt="Agriculture Field Background"
           fill
-          className="object-cover opacity-25 mix-blend-luminosity"
+          sizes="100vw"
+          className="object-cover opacity-20"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0F2318] via-[#0F2318]/80 to-[#0F2318]/90" />
       </div>

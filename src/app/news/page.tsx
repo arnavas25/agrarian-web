@@ -12,7 +12,7 @@ export default function NewsPage() {
       date: "Feb 2025",
       title: "How Biopesticides Are Reshaping Pest Management",
       desc: "Chemical pesticides affect the entire ecosystem — soil, water, air, plants and animals. Biopesticides target specific pests and then disintegrate, leaving zero residue and protecting the food chain.",
-      image: "/assets/f1cf5f52-fc2a-4e9c-80ae-8db48d8569d3.png",
+      image: "/assets/9a630eae-792a-4025-b784-bdb3d19727a6.webp",
     },
     {
       id: "2",
@@ -20,7 +20,7 @@ export default function NewsPage() {
       date: "Jan 2025",
       title: "Bio-Available NPK: Why It Outperforms Synthetic Fertilizers",
       desc: "Agrarian's bio-fertilizers enriched with bio-available NPK not only nourish plants but also actively improve soil texture, reducing dependence on expensive synthetic alternatives while maximising ROI.",
-      image: "/assets/4e62c50e-c84c-4861-b521-101a57eb9906.png",
+      image: "/assets/295e6eaa-544e-484d-8156-7afa1f8178b7.webp",
     },
     {
       id: "3",
@@ -28,7 +28,7 @@ export default function NewsPage() {
       date: "Dec 2024",
       title: "Dealer Financing: How Agrarian Is Changing Agricultural Credit",
       desc: "Agrarian's Dealer Stock Purchase Financing offers short-term revolving working capital with no collateral, 50% lower interest rates and loan disbursement within 48 hours, a first in the Indian agricultural ecosystem.",
-      image: "/assets/fe3a3193-419f-435c-9541-6279d73cd8a0.png",
+      image: "/assets/2d0409d4-2122-4b70-9b43-7b523a1532e7.webp",
     },
     {
       id: "4",
@@ -36,7 +36,7 @@ export default function NewsPage() {
       date: "Nov 2024",
       title: "Hybrid Seeds And Their Role In India's Food Revolution",
       desc: "Hybrid seed varieties are packed with nutrition and provide tremendous advantage to growers — enabling higher yields, better disease resistance and regional adaptability that traditional seeds cannot match.",
-      image: "/assets/e52be950-81f6-428f-915d-d3c3e634e189.png",
+      image: "/assets/769c747b-9089-4022-8419-d0c33bb11dcd.webp",
     },
     {
       id: "5",
@@ -44,7 +44,7 @@ export default function NewsPage() {
       date: "Oct 2024",
       title: "Keeping Our Soil Fertile For Future Generations",
       desc: "Agrarian's efforts continue to maintain sustainable soil fertility across generations of farmers. Bio-products help preserve pH levels, improve soil structure and eliminate harmful chemical accumulation over time.",
-      image: "/assets/2c31534d-dd21-4d1c-9cec-5447eb00062c.png",
+      image: "/assets/2c31534d-dd21-4d1c-9cec-5447eb00062c.webp",
     },
     {
       id: "6",
@@ -52,7 +52,7 @@ export default function NewsPage() {
       date: "Sep 2024",
       title: "Natural Bioactivators: The Science Of Smarter Crop Growth",
       desc: "Bioactivators aid beneficial microorganisms in distributing nutrients within the soil. These products allow for reduced fertilizer rates while maintaining high yields and improving soil health structurally.",
-      image: "/assets/8e5a215a-e019-4fc3-a2f6-3adff9fad4be.png",
+      image: "/assets/8e5a215a-e019-4fc3-a2f6-3adff9fad4be.webp",
     },
   ];
 
@@ -62,10 +62,11 @@ export default function NewsPage() {
       <section className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] flex items-end bg-[#0A1910] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.png"
+            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.webp"
             alt="News & Insights Apple Branch Header"
             fill
             priority
+            sizes="100vw"
             className="object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
@@ -88,7 +89,7 @@ export default function NewsPage() {
             {/* Left Photo (5 cols) */}
             <div className="lg:col-span-5 relative min-h-[240px] sm:min-h-[360px] lg:min-h-full overflow-hidden bg-gray-100">
               <Image
-                src="/assets/fb059e44-b331-4d9f-b38c-c45f06379a56.png"
+                src="/assets/36bdd50f-11ef-4fd4-b23c-d8c7846fab3b.webp"
                 alt="Why Zero Residue Farming is the Future of Agriculture"
                 fill
                 className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -153,6 +154,7 @@ export default function NewsPage() {
                       src={article.image}
                       alt={article.title}
                       fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3.5 left-3.5">
@@ -198,7 +200,7 @@ export default function NewsPage() {
       <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.png"
+            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
             alt="Field Background"
             fill
             className="object-cover opacity-40"

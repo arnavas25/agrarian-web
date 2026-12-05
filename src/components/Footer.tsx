@@ -2,25 +2,25 @@ import Link from "next/link";
 import Image from "next/image";
 
 const productLinks = [
-  { label: "Soil Health", href: "/products/soil-health" },
-  { label: "Plant Health", href: "/products/plant-health" },
-  { label: "Plant Fertility", href: "/products/plant-fertility" },
-  { label: "Plant Protection", href: "/products/plant-protection" },
+  { label: "Soil Health", href: "/solutions" },
+  { label: "Plant Health", href: "/solutions" },
+  { label: "Plant Fertility", href: "/solutions" },
+  { label: "Plant Protection", href: "/solutions" },
   { label: "Explore All", href: "/products" },
 ];
 
 const companyLinks = [
   { label: "About Us", href: "/about" },
-  { label: "Our Vision", href: "/vision" },
+  { label: "Our Vision", href: "/about#vision" },
   { label: "Sustainability", href: "/sustainability" },
-  { label: "Associates", href: "/associates" },
-  { label: "Agri Finance", href: "/agri-finance" },
+  { label: "Associates", href: "/partner" },
+  { label: "Agri Finance", href: "/#agri-finance" },
 ];
 
 const contactLinks = [
-  { label: "Get in Touch", href: "/contact" },
-  { label: "Become a Dealer", href: "/become-a-dealer" },
-  { label: "Distribution Partner", href: "/distribution-partner" },
+  { label: "Get in Touch", href: "/partner" },
+  { label: "Become a Dealer", href: "/partner" },
+  { label: "Distribution Partner", href: "/partner" },
 ];
 
 const socialLinks = [
@@ -134,13 +134,13 @@ export default function Footer() {
           <p>Agrarian 2025 All Rights Reserved</p>
           <div className="flex items-center gap-6">
             <Link
-              href="/privacy-policy"
+              href="/about"
               className="hover:text-white transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
-              href="/terms-of-use"
+              href="/partner"
               className="hover:text-white transition-colors"
             >
               Terms of Use

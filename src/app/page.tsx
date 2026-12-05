@@ -43,11 +43,12 @@ export default function Home() {
         {/* Background Image & Gradients */}
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/f1e202d5-ae92-48d8-9105-98bf8cf26d5b.png"
+            src="/assets/f1e202d5-ae92-48d8-9105-98bf8cf26d5b.webp"
             alt="Agrarian Sustainable Agriculture Hero"
             fill
             priority
-            className="object-cover object-[85%_20%] sm:object-center"
+            sizes="100vw"
+            className="object-cover object-[55%_20%] sm:object-center"
           />
           {/* Mobile gradient: strong left-to-right fade so text on left is ultra-crisp while farmer on right shines */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/95 via-black/75 to-black/20 sm:from-black/85 sm:via-black/45 sm:to-transparent" />
@@ -357,9 +358,10 @@ export default function Home() {
                 </span>
                 <div className="relative w-full h-48 sm:h-56 flex items-center justify-center my-3 sm:my-4 overflow-hidden">
                   <Image
-                    src="/assets/712e8073-c736-41f0-bc99-d8d4478d3102.png"
+                    src="/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp"
                     alt="Beauver Bio Insecticide"
                     fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
@@ -391,9 +393,10 @@ export default function Home() {
                 </span>
                 <div className="relative w-full h-48 sm:h-56 flex items-center justify-center my-3 sm:my-4 overflow-hidden">
                   <Image
-                    src="/assets/04762940-c464-436a-b75c-147bd55c96f7.png"
+                    src="/assets/04762940-c464-436a-b75c-147bd55c96f7.webp"
                     alt="Bravo Crop Protection"
                     fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
@@ -425,9 +428,10 @@ export default function Home() {
                 </span>
                 <div className="relative w-full h-48 sm:h-56 flex items-center justify-center my-3 sm:my-4 overflow-hidden">
                   <Image
-                    src="/assets/c0a8698e-05ce-4d4e-9f7c-82f2b7b44881.png"
+                    src="/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp"
                     alt="Crobia Soil Amendment"
                     fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
@@ -455,14 +459,15 @@ export default function Home() {
       </section>
 
       {/* 6. AGRI FINANCE FOR DEALERS */}
-      <section className="relative w-full py-16 sm:py-20 lg:py-28 bg-[#0A1910] text-white overflow-hidden">
+      <section id="agri-finance" className="relative w-full py-16 sm:py-20 lg:py-28 bg-[#0A1910] text-white overflow-hidden">
         {/* Background photo & overlay */}
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/0ab4a0c9-a71c-4f38-ac99-17dce9f7a904.png"
+            src="/assets/0ab4a0c9-a71c-4f38-ac99-17dce9f7a904.webp"
             alt="Agriculture Finance"
             fill
-            className="object-cover object-center opacity-30 mix-blend-luminosity"
+            sizes="100vw"
+            className="object-cover object-center opacity-20"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0A1910] via-[#0A1910]/90 to-[#0A1910]/70" />
         </div>
@@ -494,7 +499,7 @@ export default function Home() {
             ].map((f, i) => (
               <div
                 key={i}
-                className="bg-[#163A24]/60 backdrop-blur-sm border border-[#2D6A3F]/50 rounded-xl p-4 sm:p-5 flex flex-col items-center text-center justify-center"
+                className="bg-[#163A24]/85 border border-[#2D6A3F]/50 rounded-xl p-4 sm:p-5 flex flex-col items-center text-center justify-center"
               >
                 <span className="font-bebas text-2xl sm:text-4xl text-[#F5B800]">
                   {f.stat}

@@ -25,7 +25,7 @@ const productDataMap: Record<string, ProductDetails> = {
     dosage: "25 ml/acre",
     crops:
       "Paddy, Wheat, Maize, Pulses, Oil seeds, Cotton, Tomato, Chilly, Capsicum, Chilies, Cabbage, Cauliflower, Cucurbits, Beans, Pea, Cardamom, Apple, Grapes, Citrus, Mango, Guava, Papaya, Pomegranate, Cumin, Ginger, Tea and Plantation crops",
-    mainImage: "/assets/712e8073-c736-41f0-bc99-d8d4478d3102.png",
+    mainImage: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   bravo: {
     name: "Bravo",
@@ -37,7 +37,7 @@ const productDataMap: Record<string, ProductDetails> = {
     dosage: "1.5 to 2.0 ml per litre of water",
     crops:
       "Paddy, Cotton, Chilly, Sugarcane, Soybean, Groundnut, Brinjal, Okra, Tomato, Horticulture crops",
-    mainImage: "/assets/04762940-c464-436a-b75c-147bd55c96f7.png",
+    mainImage: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   crobia: {
     name: "Crobia",
@@ -49,7 +49,7 @@ const productDataMap: Record<string, ProductDetails> = {
     dosage: "4 to 5 kg per acre mixed with organic manure",
     crops:
       "Paddy, Wheat, Sugarcane, Cotton, Potato, Onion, Garlic, Pulses, All Fruits & Vegetables, Floriculture",
-    mainImage: "/assets/c0a8698e-05ce-4d4e-9f7c-82f2b7b44881.png",
+    mainImage: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
 };
 
@@ -198,21 +198,21 @@ export default async function ProductDetailPage({
                 type: "Biological",
                 sub: "Bio Insecticide",
                 slug: "beauver",
-                img: "/assets/712e8073-c736-41f0-bc99-d8d4478d3102.png",
+                img: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
               },
               {
                 name: "Bravo",
                 type: "Chemical",
                 sub: "Control BPH & Whiteflies",
                 slug: "bravo",
-                img: "/assets/04762940-c464-436a-b75c-147bd55c96f7.png",
+                img: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
               },
               {
                 name: "Crobia",
                 type: "Biological",
                 sub: "Biological Soil Amendment",
                 slug: "crobia",
-                img: "/assets/c0a8698e-05ce-4d4e-9f7c-82f2b7b44881.png",
+                img: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
               },
             ].map((p, idx) => (
               <div
@@ -275,7 +275,7 @@ export default async function ProductDetailPage({
       <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/faf7a0a4-4c5c-4420-bcf3-c6defb4cafc1.png"
+            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
             alt="Field Background"
             fill
             className="object-cover opacity-40"

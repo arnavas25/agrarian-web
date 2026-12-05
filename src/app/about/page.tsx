@@ -11,10 +11,11 @@ export default function AboutPage() {
         {/* Background photo & overlay */}
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/3ed6385d-1259-47db-baf7-53d902c39216.png"
+            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.webp"
             alt="About Agrarian Agriculture Field"
             fill
             priority
+            sizes="100vw"
             className="object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
@@ -88,7 +89,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5">
               <div className="relative w-full h-[280px] sm:h-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                 <Image
-                  src="/assets/ff89fe62-d1c0-455a-82f5-82936560c6c5.png"
+                  src="/assets/ff89fe62-d1c0-455a-82f5-82936560c6c5.webp"
                   alt="Agrarian Field Operations"
                   fill
                   className="object-cover object-center hover:scale-105 transition-transform duration-500"
@@ -112,10 +113,11 @@ export default function AboutPage() {
         {/* Background farm photo overlay */}
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/fe0679b7-e0e9-4fc1-87bc-9bd6b739d1ee.png"
+            src="/assets/fe0679b7-e0e9-4fc1-87bc-9bd6b739d1ee.webp"
             alt="Farm Field Background"
             fill
-            className="object-cover object-center opacity-20 mix-blend-luminosity"
+            sizes="100vw"
+            className="object-cover object-center opacity-15"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0F2318] via-[#0F2318]/90 to-[#0F2318]/80" />
         </div>
@@ -185,7 +187,7 @@ export default function AboutPage() {
               ].map((val, idx) => (
                 <div
                   key={idx}
-                  className="bg-[#163A24]/70 border border-[#2D6A3F]/60 backdrop-blur-sm rounded-2xl p-6 sm:p-8 hover:border-[#F5B800]/50 transition-all duration-300 flex flex-col justify-between"
+                  className="bg-[#163A24]/85 border border-[#2D6A3F]/60 rounded-2xl p-6 sm:p-8 hover:border-[#F5B800]/50 transition-colors duration-200 flex flex-col justify-between"
                 >
                   <div>
                     <div className="w-12 h-12 rounded-xl bg-[#0F2318] flex items-center justify-center mb-5">
@@ -226,7 +228,7 @@ export default function AboutPage() {
       </section>
 
       {/* 4. OUR VISION SECTION (6 Cards Grid) */}
-      <section className="w-full py-16 sm:py-20 lg:py-28 bg-[#F8F4ED]">
+      <section id="vision" className="w-full py-16 sm:py-20 lg:py-28 bg-[#F8F4ED]">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-10 lg:px-[120px]">
           <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
             <span className="font-bebas text-xs sm:text-base tracking-widest text-[#204d39] uppercase block mb-2">

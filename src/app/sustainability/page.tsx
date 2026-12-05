@@ -9,7 +9,7 @@ export default function SustainabilityPage() {
       <section className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] flex items-end bg-[#0A1910] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/9760ccf3-dca6-43d3-93d5-549103390025.png"
+            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.webp"
             alt="Sustainability Header Apple Branch"
             fill
             priority
@@ -53,7 +53,7 @@ export default function SustainabilityPage() {
             {/* Right Col (5 cols): Sunset field photo */}
             <div className="lg:col-span-5 relative min-h-[260px] sm:min-h-[320px] lg:min-h-full">
               <Image
-                src="/assets/e2b438b1-67be-4be0-a44a-02d217108ca3.png"
+                src="/assets/e2b438b1-67be-4be0-a44a-02d217108ca3.webp"
                 alt="Zero Residue Sunset Wheat Field"
                 fill
                 className="object-cover object-center"
@@ -277,7 +277,7 @@ export default function SustainabilityPage() {
           {/* Subtle Background Texture at 10% opacity matching Figma */}
           <div className="absolute inset-0 opacity-10 pointer-events-none">
             <Image
-              src="/assets/44644c0a-05c2-4e35-99c4-986264bc15ac.png"
+              src="/assets/44644c0a-05c2-4e35-99c4-986264bc15ac.webp"
               alt="Texture Overlay"
               fill
               className="object-cover"
@@ -397,7 +397,7 @@ export default function SustainabilityPage() {
       <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/5cae34b3-a62c-4c7d-baac-105abfad8220.png"
+            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
             alt="Field Background"
             fill
             className="object-cover opacity-40"

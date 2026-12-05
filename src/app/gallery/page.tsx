@@ -19,84 +19,84 @@ const galleryItems: GalleryItem[] = [
     title: "Zero Residue Paddy Fields",
     location: "Haryana, India",
     category: "Fields",
-    image: "/assets/b6ce100f-0f11-40b9-b1e9-bee9488092c5.png",
+    image: "/assets/2c31534d-dd21-4d1c-9cec-5447eb00062c.webp",
   },
   {
     id: "2",
     title: "Farmers Adopting Biopesticides",
     location: "Punjab, India",
     category: "Farmers",
-    image: "/assets/f781069e-8cb8-4649-8aee-60aae5126251.png",
+    image: "/assets/f781069e-8cb8-4649-8aee-60aae5126251.webp",
   },
   {
     id: "3",
     title: "Natural Crop Growth",
     location: "Bio-Fertilizer Field Trial",
     category: "Products",
-    image: "/assets/9a630eae-792a-4025-b784-bdb3d19727a6.png",
+    image: "/assets/9a630eae-792a-4025-b784-bdb3d19727a6.webp",
   },
   {
     id: "4",
     title: "Sustainable Wheat Cultivation",
     location: "Rajasthan, India",
     category: "Fields",
-    image: "/assets/295e6eaa-544e-484d-8156-7afa1f8178b7.png",
+    image: "/assets/295e6eaa-544e-484d-8156-7afa1f8178b7.webp",
   },
   {
     id: "5",
     title: "Farmer Training Day",
     location: "Agrarian Field Outreach",
     category: "Events",
-    image: "/assets/2d0409d4-2122-4b70-9b43-7b523a1532e7.png",
+    image: "/assets/2d0409d4-2122-4b70-9b43-7b523a1532e7.webp",
   },
   {
     id: "6",
     title: "High-Yield Hybrid Seeds",
     location: "Maharashtra Trial Plot",
     category: "Products",
-    image: "/assets/769c747b-9089-4022-8419-d0c33bb11dcd.png",
+    image: "/assets/769c747b-9089-4022-8419-d0c33bb11dcd.webp",
   },
   {
     id: "7",
     title: "Soil Health Regeneration",
     location: "Active Bio Microbes Trial",
     category: "Fields",
-    image: "/assets/93173c2b-9dfc-4962-a07c-78d10a4d99d1.png",
+    image: "/assets/8e5a215a-e019-4fc3-a2f6-3adff9fad4be.webp",
   },
   {
     id: "8",
     title: "Vegetable Garden Bio Trial",
     location: "Zero Residue Tomatoes",
     category: "Products",
-    image: "/assets/a125763c-6891-422d-91fc-9773a0c96162.png",
+    image: "/assets/a125763c-6891-422d-91fc-9773a0c96162.webp",
   },
   {
     id: "9",
     title: "Farm Workers Health & Safety",
     location: "Safe Organic Spraying",
     category: "Farmers",
-    image: "/assets/0120f110-89a9-4280-81ba-dc981192c5db.png",
+    image: "/assets/0120f110-89a9-4280-81ba-dc981192c5db.webp",
   },
   {
     id: "10",
     title: "Drone Sprayer Demonstration",
     location: "Precision Bio Application",
     category: "Videos",
-    image: "/assets/36bdd50f-11ef-4fd4-b23c-d8c7846fab3b.png",
+    image: "/assets/36bdd50f-11ef-4fd4-b23c-d8c7846fab3b.webp",
   },
   {
     id: "11",
     title: "Farmer Success Story",
     location: "Paddy 10 Acres Yield Leap",
     category: "Farmers",
-    image: "/assets/c6eff2fb-4f69-4fe9-a947-85f21e5bc645.png",
+    image: "/assets/c6eff2fb-4f69-4fe9-a947-85f21e5bc645.webp",
   },
   {
     id: "12",
     title: "Agrarian Regional Training Session",
     location: "Dealer & Farmer Workshop",
     category: "Events",
-    image: "/assets/beed8c8b-68c1-4240-9d66-6521d6ab2676.png",
+    image: "/assets/beed8c8b-68c1-4240-9d66-6521d6ab2676.webp",
   },
 ];
 
@@ -115,10 +115,11 @@ export default function GalleryPage() {
       <section className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] flex items-end bg-[#0A1910] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/63f5723b-96b4-4897-a236-6bbf483d2613.png"
+            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.webp"
             alt="Gallery Header Apple Branch"
             fill
             priority
+            sizes="100vw"
             className="object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
@@ -135,7 +136,7 @@ export default function GalleryPage() {
       </section>
 
       {/* 2. FILTER TABS BAR */}
-      <section className="sticky top-[80px] z-30 w-full bg-white/95 backdrop-blur-md border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-10 shadow-sm">
+      <section className="sticky top-[64px] sm:top-[80px] z-30 w-full bg-white/95 border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-10 shadow-sm">
         <div className="mx-auto max-w-[1200px] flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 scrollbar-none w-full sm:w-auto">
             {categories.map((tab) => (
@@ -173,6 +174,7 @@ export default function GalleryPage() {
                   src={item.image}
                   alt={item.title}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
 
@@ -216,7 +218,7 @@ export default function GalleryPage() {
             {/* Featured Video Card (7 cols on lg) */}
             <div className="lg:col-span-7 relative h-[260px] sm:h-[420px] rounded-[16px] overflow-hidden shadow-lg group">
               <Image
-                src="/assets/36bdd50f-11ef-4fd4-b23c-d8c7846fab3b.png"
+                src="/assets/36bdd50f-11ef-4fd4-b23c-d8c7846fab3b.webp"
                 alt="Beauver Bio-Insecticide Field Trial"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -248,7 +250,7 @@ export default function GalleryPage() {
               {/* Card 2 */}
               <div className="relative h-[180px] sm:h-[195px] rounded-[16px] overflow-hidden shadow-md group">
                 <Image
-                  src="/assets/c6eff2fb-4f69-4fe9-a947-85f21e5bc645.png"
+                  src="/assets/c6eff2fb-4f69-4fe9-a947-85f21e5bc645.webp"
                   alt="Farmer Success Story"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -274,7 +276,7 @@ export default function GalleryPage() {
               {/* Card 3 */}
               <div className="relative h-[180px] sm:h-[195px] rounded-[16px] overflow-hidden shadow-md group">
                 <Image
-                  src="/assets/beed8c8b-68c1-4240-9d66-6521d6ab2676.png"
+                  src="/assets/beed8c8b-68c1-4240-9d66-6521d6ab2676.webp"
                   alt="Dealer & Farmer Training Workshop"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -305,7 +307,7 @@ export default function GalleryPage() {
       <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/39a49119-41e8-437d-b9d4-f665f4dcb660.png"
+            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
             alt="Field Background"
             fill
             className="object-cover opacity-40"

@@ -26,7 +26,7 @@ export default function PartnerPage() {
       <section className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] flex items-end bg-[#0A1910] overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.png"
+            src="/assets/00086ba3-375f-4410-82f8-cdb0dbf1e82a.webp"
             alt="Become a Partner Header"
             fill
             priority
@@ -237,7 +237,7 @@ export default function PartnerPage() {
       <section className="relative w-full overflow-hidden bg-[#0A1910] py-16 sm:py-28">
         <div className="absolute inset-0 pointer-events-none">
           <Image
-            src="/assets/5cae34b3-a62c-4c7d-baac-105abfad8220.png"
+            src="/assets/328c5353-2481-4519-8019-ecd26b3bd9f4.webp"
             alt="Field Background"
             fill
             className="object-cover opacity-40"

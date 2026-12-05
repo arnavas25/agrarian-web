@@ -12,6 +12,8 @@ export default function Navbar() {
 
   const solutionsRef = useRef<HTMLDivElement>(null);
   const moreRef = useRef<HTMLDivElement>(null);
+  const solutionsHoverRef = useRef<number>(0);
+  const moreHoverRef = useRef<number>(0);
 
   // Close dropdowns when clicking outside
   useEffect(() => {
@@ -35,7 +37,7 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#f6f6f4] border-b border-[#9ea6b1]/40 shadow-sm transition-all">
+    <header className="sticky top-0 z-50 w-full bg-[#f6f6f4] border-b border-[#9ea6b1]/40 shadow-sm">
       <div className="w-full max-w-[1440px] mx-auto h-[64px] sm:h-[80px] px-4 sm:px-8 lg:px-12 xl:px-[120px] flex items-center justify-between">
         {/* 1. Brand Logo (Left) */}
         <Link
@@ -70,12 +72,23 @@ export default function Navbar() {
           <div
             ref={solutionsRef}
             className="relative"
-            onMouseEnter={() => setSolutionsOpen(true)}
-            onMouseLeave={() => setSolutionsOpen(false)}
+            onPointerEnter={(e) => {
+              if (e.pointerType === "mouse" && !solutionsOpen) {
+                solutionsHoverRef.current = Date.now();
+                setSolutionsOpen(true);
+              }
+            }}
+            onPointerLeave={(e) => {
+              if (e.pointerType === "mouse") setSolutionsOpen(false);
+            }}
           >
             <button
-              onClick={() => setSolutionsOpen((prev) => !prev)}
-              className={`flex items-center gap-1.5 font-['Roboto',sans-serif] text-[15px] xl:text-[16px] font-medium transition-colors py-2 ${
+              type="button"
+              onClick={() => {
+                if (solutionsOpen && Date.now() - solutionsHoverRef.current < 350) return;
+                setSolutionsOpen((prev) => !prev);
+              }}
+              className={`flex items-center gap-1.5 font-['Roboto',sans-serif] text-[15px] xl:text-[16px] font-medium transition-colors py-2 touch-manipulation ${
                 pathname === "/solutions" || pathname.startsWith("/products")
                   ? "text-[#204d39] font-bold"
                   : "text-black hover:text-[#204d39]"
@@ -103,7 +116,7 @@ export default function Navbar() {
             {/* Dropdown Menu */}
             {solutionsOpen && (
               <div className="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[300px] z-50">
-                <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 py-3 overflow-hidden animate-in fade-in-50 duration-150">
+                <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 py-3 overflow-hidden">
                   <div className="px-4 py-2 border-b border-gray-100">
                     <p className="text-xs uppercase font-bold tracking-wider text-gray-400">
                       Agrarian Solutions
@@ -187,12 +200,23 @@ export default function Navbar() {
           <div
             ref={moreRef}
             className="relative"
-            onMouseEnter={() => setMoreOpen(true)}
-            onMouseLeave={() => setMoreOpen(false)}
+            onPointerEnter={(e) => {
+              if (e.pointerType === "mouse" && !moreOpen) {
+                moreHoverRef.current = Date.now();
+                setMoreOpen(true);
+              }
+            }}
+            onPointerLeave={(e) => {
+              if (e.pointerType === "mouse") setMoreOpen(false);
+            }}
           >
             <button
-              onClick={() => setMoreOpen((prev) => !prev)}
-              className={`flex items-center gap-1.5 font-['Roboto',sans-serif] text-[15px] xl:text-[16px] font-medium transition-colors py-2 ${
+              type="button"
+              onClick={() => {
+                if (moreOpen && Date.now() - moreHoverRef.current < 350) return;
+                setMoreOpen((prev) => !prev);
+              }}
+              className={`flex items-center gap-1.5 font-['Roboto',sans-serif] text-[15px] xl:text-[16px] font-medium transition-colors py-2 touch-manipulation ${
                 pathname === "/gallery" || pathname === "/partner"
                   ? "text-[#204d39] font-bold"
                   : "text-black hover:text-[#204d39]"
@@ -220,7 +244,7 @@ export default function Navbar() {
             {/* More Menu Dropdown */}
             {moreOpen && (
               <div className="absolute right-0 top-full pt-2 w-[270px] z-50">
-                <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 py-3 overflow-hidden animate-in fade-in-50 duration-150">
+                <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 py-3 overflow-hidden">
                   <Link
                     href="/gallery"
                     className={`block px-4 py-2.5 text-sm transition-colors ${
@@ -287,8 +311,9 @@ export default function Navbar() {
             Contact
           </Link>
           <button
+            type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="p-1.5 text-[#0F2318] hover:text-[#204d39] transition-colors rounded-lg focus:outline-none"
+            className="p-1.5 text-[#0F2318] hover:text-[#204d39] transition-colors rounded-lg focus:outline-none touch-manipulation"
             aria-label="Toggle menu"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2.2} viewBox="0 0 24 24">
@@ -304,7 +329,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#f6f6f4] border-t border-[#9ea6b1]/50 px-5 sm:px-8 py-5 space-y-2 max-h-[calc(100vh-68px)] sm:max-h-[calc(100vh-80px)] overflow-y-auto animate-in slide-in-from-top-2 duration-150 shadow-xl">
+        <div className="lg:hidden bg-[#f6f6f4] border-t border-[#9ea6b1]/50 px-5 sm:px-8 py-5 space-y-2 max-h-[calc(100vh-64px)] overflow-y-auto shadow-xl">
           <Link
             href="/"
             className={`block py-2.5 px-3 rounded-lg text-base font-medium transition-colors ${

@@ -26,7 +26,7 @@ const productsList: Product[] = [
     category: "Bio Insecticide",
     subtitle: "Bio Insecticide",
     desc: "Beneficial entomopathogenic fungi controlling sucking pests and caterpillars safely.",
-    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "2",
@@ -36,7 +36,7 @@ const productsList: Product[] = [
     category: "Pest Management",
     subtitle: "Control BPH & Whiteflies",
     desc: "Rapid knockdown formulation engineered for pest resistance breaking in paddy and cotton.",
-    image: "/assets/4e5da0cd-b69f-4d7a-a9b5-63ae2b17f752.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "3",
@@ -46,7 +46,7 @@ const productsList: Product[] = [
     category: "Soil Health",
     subtitle: "Biological Soil Amendment",
     desc: "Multi-strain bacterial inoculant improving nutrient uptake and organic matter decomposition.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
     id: "4",
@@ -56,7 +56,7 @@ const productsList: Product[] = [
     category: "Bio Insecticide",
     subtitle: "Soil Grubs & Termite Control",
     desc: "Soil applied biological granules guarding the root zone against subterranean grubs.",
-    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "5",
@@ -66,7 +66,7 @@ const productsList: Product[] = [
     category: "Pest Management",
     subtitle: "Broad Spectrum Protectant",
     desc: "High-grade suspension concentrate for targeted foliage pest elimination.",
-    image: "/assets/4e5da0cd-b69f-4d7a-a9b5-63ae2b17f752.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "6",
@@ -76,7 +76,7 @@ const productsList: Product[] = [
     category: "Bio-Fertilizer",
     subtitle: "Complete Microbial Nutrition",
     desc: "Consortium of nitrogen-fixing, phosphorus-solubilizing, and potash-mobilizing bacteria.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
     id: "7",
@@ -86,7 +86,7 @@ const productsList: Product[] = [
     category: "Bio Insecticide",
     subtitle: "High Spore Density",
     desc: "Concentrated liquid formulation designed for mechanized aerial or tractor spraying.",
-    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
   {
     id: "8",
@@ -96,7 +96,7 @@ const productsList: Product[] = [
     category: "Pest Management",
     subtitle: "Translaminar Defense",
     desc: "Protects leaf undersides and dense canopy interiors where pests shelter.",
-    image: "/assets/4e5da0cd-b69f-4d7a-a9b5-63ae2b17f752.png",
+    image: "/assets/04762940-c464-436a-b75c-147bd55c96f7.webp",
   },
   {
     id: "9",
@@ -106,7 +106,7 @@ const productsList: Product[] = [
     category: "Soil Health",
     subtitle: "Endomycorrhizal Fungi",
     desc: "Expands root absorption surface area by up to 700% for extreme drought resilience.",
-    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.png",
+    image: "/assets/13c994c8-d703-4789-b76a-736d8ee22c21.webp",
   },
   {
     id: "10",
@@ -116,7 +116,7 @@ const productsList: Product[] = [
     category: "Plant Fertility",
     subtitle: "Seed Treatment Inoculant",
     desc: "Coating microbes that jumpstart germination and provide early seedling vigor.",
-    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.png",
+    image: "/assets/3f9cf438-be27-4744-890a-f18f4338f356.webp",
   },
 ];
 
@@ -160,7 +160,7 @@ export default function ProductsCatalogPage() {
       </section>
 
       {/* 2. FILTER CONTROLS BAR */}
-      <section className="sticky top-[80px] z-30 w-full bg-white/95 backdrop-blur-md border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-12 lg:px-[120px]">
+      <section className="sticky top-[64px] sm:top-[80px] z-30 w-full bg-white/95 border-b border-[#DCDFE3] py-3 sm:py-4 px-4 sm:px-12 lg:px-[120px]">
         <div className="mx-auto max-w-[1440px] flex items-center justify-between">
           <div className="flex items-center gap-2 sm:gap-3 overflow-x-auto scrollbar-none">
             <span className="text-xs font-semibold uppercase text-[#737F8F] shrink-0">
